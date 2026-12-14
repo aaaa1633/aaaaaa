@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Wrangler configuration
+wrangler.toml
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# Lock files
+package-lock.json
+
+# Build artifacts
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
